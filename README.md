@@ -119,8 +119,4 @@ I'm always interested in **technology, AI, programming, interesting projects, an
 
 Feel free to explore my repositories and follow my journey as I learn, build, break things, and build them better. 🚀
 
----
 
-⭐ **If you find something interesting in my repositories, feel free to star it!**
-
-![Profile Views](https://komarev.com/ghpvc/?username=nihad-777\&color=blue)
