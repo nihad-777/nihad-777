@@ -112,13 +112,6 @@ RAG & LLM Applications
 
 ---
 
-## 📊 GitHub Stats
-
-![Nihad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight)
-
----
 
 ## 🤝 Let's Connect
 
@@ -130,4 +123,4 @@ Feel free to explore my repositories and follow my journey as I learn, build, br
 
 ⭐ **If you find something interesting in my repositories, feel free to star it!**
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME\&color=blue)
+![Profile Views](https://komarev.com/ghpvc/?username=nihad-777\&color=blue)
